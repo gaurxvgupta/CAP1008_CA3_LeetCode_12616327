@@ -1,4 +1,4 @@
-// LeetCode 268 - Missing Number
+// LeetCode 15 - 3Sum
 #include <stdlib.h>
 
 int cmp(const void *a, const void *b) {
